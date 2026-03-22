@@ -1,0 +1,33 @@
+
+
+/* container */
+#sell-window.container {
+  background: #ffffff;
+}
+
+/* SELL button */
+#sell-window .btn-red {
+  background: #f34141;
+  color: #fff;
+}
+
+#sell-window .btn-red:hover {
+  background: #fa7474;
+}
+
+/* CANCEL button */
+#sell-window .btn-grey {
+  background: #f34141;
+  color: #fff;
+}
+
+#sell-window .btn-grey:hover {
+  background: #fa7474;
+  color: #fff;
+}
+
+/* inputs focus (optional visual clarity) */
+#sell-window .inputs fieldset:focus-within {
+  border: 0.7px solid #f34141;
+}
+
